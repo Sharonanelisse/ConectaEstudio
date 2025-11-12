@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conecta Estudio — Dashboard</title>
+
+    <!-- Tipografía -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo-circle">CE</div>
+            <div class="brand-text">
+                <span class="title">Conecta Estudio</span>
+                <span class="subtitle">Versión Beta</span>
+            </div>
+        </div>
+
+        <nav class="top-actions">
+            <button class="btn icon">🔔</button>
+            <button class="btn">Mi Perfil</button>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <!-- Feed (izquierda) -->
+        <section class="panel feed">
+            <h3>📢 Feed</h3>
+            <div class="card">
+                <strong>Tutoría extra de Álgebra</strong>
+                <p class="muted">Jueves 5:00 PM · Aula virtual</p>
+            </div>
+            <div class="card">
+                <strong>Dudas sobre tarea 3</strong>
+                <p class="muted">7 respuestas • Última: 2h</p>
+            </div>
+            <div class="card small">
+                <strong>Recordatorio</strong>
+                <p class="muted">Revisa la rúbrica antes de entregar.</p>
+            </div>
+        </section>
+
+        <!-- Calendario (centro) -->
+        <section class="panel calendar">
+            <div class="panel-header">
+                <h3>📅 Calendario semanal</h3>
+                <div class="week-range">Lun 10 Nov - Dom 16 Nov</div>
+            </div>
+
+            <div class="week-grid">
+                <div class="day">
+                    <div class="day-name">Lun</div>
+                    <div class="event">Estudio Álgebra • 7:00 PM</div>
+                </div>
+                <div class="day">
+                    <div class="day-name">Mar</div>
+                    <div class="event">Entrega: Hito 2 (Programación)</div>
+                </div>
+                <div class="day">
+                    <div class="day-name">Mié</div>
+                    <div class="event">Grupo: Matemáticas • 6:00 PM</div>
+                </div>
+                <div class="day">
+                    <div class="day-name">Jue</div>
+                    <div class="event">Tutoría Álgebra • 5:00 PM</div>
+                </div>
+                <div class="day">
+                    <div class="day-name">Vie</div>
+                    <div class="event">Revisión de proyecto • 4:00 PM</div>
+                </div>
+                <div class="day">
+                    <div class="day-name">Sáb</div>
+                    <div class="event muted">-</div>
+                </div>
+                <div class="day">
+                    <div class="day-name">Dom</div>
+                    <div class="event muted">-</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grupos (derecha) -->
+        <aside class="panel groups">
+            <h3>👥 Grupos activos</h3>
+
+            <div class="group-card">
+                <div class="group-title">Programación</div>
+                <div class="group-meta">12 miembros</div>
+                <button class="btn small">Unirme</button>
+            </div>
+
+            <div class="group-card">
+                <div class="group-title">Matemáticas</div>
+                <div class="group-meta">8 miembros</div>
+                <button class="btn small secondary">Unirme</button>
+            </div>
+
+            <div class="progress-card">
+                <div class="progress-title">Progreso</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:62%"></div>
+                </div>
+                <div class="progress-stats">62% completado • Tareas pendientes: <strong>2</strong></div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="page-footer">
+        <p>Hecho con empatía · Conecta Estudio — Proyecto piloto</p>
+    </footer>
+
+    <!-- Optional: Pequeño script para interacción si quieres -->
+    <script>
+        // ejemplo: abrir links o botones (placeholder)
+        document.querySelectorAll('.btn').forEach(b => {
+            b.addEventListener('click', e => {
+                if (b.classList.contains('small')) {
+                    alert('Función de unir al grupo (demo)');
+                } else {
+                    alert('Funcionalidad de perfil/notificaciones (demo)');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
